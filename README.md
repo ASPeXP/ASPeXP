@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @ASPeXP
 - I'm Forward Deployed Engineer(FDE) on my side projects
-- 👀 I’m interested in Blockchain, Web scraping, NextJS, Web API programming.
-- 🌱 I’m currently learning Langchain & Data Analysis with Python, API with GO also ElysiaJS framework in Bun.
+- 👀 I’m interested in AI SDLC, Inference, Blockchain, Web scraping, NextJS, Web API programming.
+- 🌱 I’m currently learning to be a good FDE.
 - 📫 How to reach me ==> at AspExp on Twitter
 
 <!---
